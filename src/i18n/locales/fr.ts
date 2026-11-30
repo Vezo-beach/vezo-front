@@ -43,7 +43,7 @@ const fr = {
   },
   home: {
     introEyebrow: 'HÔTEL ⭐ ⭐ ⭐ À MORONDAVA',
-    introTitle: 'Hôtel Le Vezo Beach Morondava ⭐⭐⭐',
+    introTitle: 'Hôtel Le Vezo Beach Morondava',
     introText:
       'Vezo Beach Morondava est un hôtel 3 étoiles idéalement situé au bord de la mer. Profitez de vacances relaxantes dans un cadre magnifique avec des vues imprenables sur l’océan. Notre hôtel offre un hébergement confortable et des services de qualité pour rendre votre séjour inoubliable. Détendez-vous sur la plage de sable fin,',
     introTextContinued:

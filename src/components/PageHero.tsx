@@ -71,7 +71,7 @@ export default function PageHero({
             ref={slideRef}
             className={
               slideTitle === 'serif'
-                ? 'max-w-full font-serif text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-wide'
+                ? 'max-w-full font-sans text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-wide'
                 : 'max-w-full font-sans font-bold uppercase text-white text-4xl sm:text-5xl md:text-6xl tracking-wider'
             }
             initial={{ x: 0 }}
@@ -82,14 +82,14 @@ export default function PageHero({
           </motion.h1>
         ) : (
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
-            <h1 className="font-serif text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-wide">{title}</h1>
+            <h1 className="font-sans text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-wide">{title}</h1>
             <div className="flex items-center justify-center gap-4 mt-3">
               <span className="h-px w-10 bg-gold-500" />
               <span className="h-1.5 w-1.5 rounded-full bg-gold-500" />
               <span className="h-px w-10 bg-gold-500" />
             </div>
             {subtitle && (
-              <p className="mt-6 max-w-2xl mx-auto text-white/85 font-serif italic text-base md:text-lg tracking-wide">{subtitle}</p>
+              <p className="mt-6 max-w-2xl mx-auto text-white/85 font-sans text-base md:text-lg tracking-wide">{subtitle}</p>
             )}
           </motion.div>
         )}

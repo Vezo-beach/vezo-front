@@ -12,7 +12,7 @@ const HERO_PAUSE_MS = 2000
  * Full-screen hero replicating the reference photo:
  * - Full-bleed building image (dusk lighting)
  * - Centered "LE VEZO BEACH" / "M O R O N D A V A" title with gold divider
- * - Tagline in italic serif
+ * - Tagline in Inter sans-serif
  * - Floating white booking bar overlapping the bottom edge
  *
  * IMAGE: /public/images/hero/hero-building.jpg
@@ -94,7 +94,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, ease: 'easeOut' }}
         >
-          <h1 className="font-serif text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-wide">
+          <h1 className="font-sans text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-wide">
             {t('hero.title')}
             <span className="sr-only"> {t('hero.subtitle')}</span>
           </h1>
@@ -105,7 +105,7 @@ export default function Hero() {
             </span>
             <span className="h-px w-10 bg-gold-500" />
           </div>
-          <p className="mt-6 text-white/85 font-serif italic text-base md:text-lg tracking-wide">
+          <p className="mt-6 text-white/85 font-sans text-base md:text-lg tracking-wide">
             {t('hero.tagline')}
           </p>
         </motion.div>

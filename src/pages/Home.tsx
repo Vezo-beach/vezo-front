@@ -48,8 +48,9 @@ export default function Home() {
           eyebrow={t('home.introEyebrow')}
           eyebrowClassName="!text-black"
           title={t('home.introTitle')}
-          titleClassName="!text-black"
+          titleClassName="!text-black sm:whitespace-nowrap"
         />
+        <p className="section-title !text-black text-center" aria-hidden="true">⭐⭐⭐</p>
         <div className="mt-10 grid grid-cols-1 text-gray-600 leading-relaxed md:grid-cols-2">
           <p className="first-letter:float-left first-letter:mr-3 first-letter:font-serif first-letter:text-7xl first-letter:leading-[0.8] first-letter:text-black md:pr-8">
             {t('home.introText')}
@@ -76,7 +77,7 @@ export default function Home() {
                   </div>
                   <div className="p-6">
                     <s.icon className="text-brand-gold mb-3" size={24} />
-                    <h3 className="font-serif text-lg text-charcoal mb-2">{t(`home.${s.key}Title`)}</h3>
+                    <h3 className="font-sans text-lg text-charcoal mb-2">{t(`home.${s.key}Title`)}</h3>
                     <p className="text-sm text-gray-600 leading-relaxed">{t(`home.${s.key}Text`)}</p>
                   </div>
                 </Link>

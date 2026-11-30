@@ -55,7 +55,7 @@ textarea {
 
 @layer components {
   .section-title {
-    @apply font-serif text-3xl md:text-5xl text-charcoal tracking-wide;
+    @apply font-sans text-3xl md:text-5xl text-charcoal tracking-wide;
   }
   .section-eyebrow {
     @apply text-gold-600 font-sans text-xs md:text-sm tracking-widest2 uppercase font-medium mb-3;
