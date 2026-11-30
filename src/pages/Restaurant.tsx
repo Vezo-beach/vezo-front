@@ -36,6 +36,7 @@ export default function Restaurant() {
           eyebrow={t('restaurant.sectionEyebrow')}
           title={t('restaurant.sectionTitle')}
           text={t('restaurant.sectionText')}
+          textClassName="font-iosevka"
         />
       </AnimatedSection>
 
