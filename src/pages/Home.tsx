@@ -51,8 +51,8 @@ export default function Home() {
           titleClassName="!text-black sm:whitespace-nowrap"
         />
         <p className="section-title !text-black text-center mt-3" aria-hidden="true">⭐⭐⭐</p>
-        <div className="mt-10 grid grid-cols-1 text-gray-600 leading-relaxed md:grid-cols-2">
-          <p className="first-letter:float-left first-letter:mr-3 first-letter:font-serif first-letter:text-7xl first-letter:leading-[0.8] first-letter:text-black md:pr-8">
+        <div className="mt-10 grid grid-cols-1 font-iosevka text-left text-gray-600 leading-relaxed md:grid-cols-2">
+          <p className="first-letter:float-left first-letter:mr-3 first-letter:text-7xl first-letter:leading-[0.8] first-letter:text-black md:pr-8">
             {t('home.introText')}
           </p>
           <p className="mt-4 md:mt-0 md:border-l md:border-gold-500 md:pl-8">{t('home.introTextContinued')}</p>
