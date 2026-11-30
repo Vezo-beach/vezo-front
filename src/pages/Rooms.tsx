@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import { Check } from 'lucide-react'
+import { Check, Star } from 'lucide-react'
 import PageHero from '@/components/PageHero'
 import AnimatedSection from '@/components/AnimatedSection'
 import SectionHeading from '@/components/SectionHeading'
@@ -11,6 +11,7 @@ import { roomCategories } from '@/data/roomCategories'
 export default function Rooms() {
   const { t } = useTranslation()
   const roomImages = useGalleryImages('rooms')
+  const [introTextBeforeStars, introTextAfterStars] = t('rooms.introText').split('⭐ ⭐ ⭐')
 
   return (
     <>
@@ -18,7 +19,22 @@ export default function Rooms() {
 
       {/* Intro */}
       <AnimatedSection className="container-luxe py-20 md:py-24">
-        <SectionHeading eyebrow={t('common.ourStory')} title={t('rooms.introTitle')} text={t('rooms.introText')} />
+        <SectionHeading
+          eyebrow={t('common.ourStory')}
+          title={t('rooms.introTitle')}
+          text={
+            <>
+              {introTextBeforeStars}
+              <span className="inline-flex align-middle gap-0.5 text-gold-500" aria-hidden="true">
+                {[0, 1, 2].map((star) => (
+                  <Star key={star} size={16} fill="currentColor" strokeWidth={1.5} />
+                ))}
+              </span>
+              {introTextAfterStars}
+            </>
+          }
+          textClassName="font-iosevka"
+        />
       </AnimatedSection>
 
       {/* Amenities */}
