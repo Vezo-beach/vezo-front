@@ -64,7 +64,7 @@ export default function Events() {
   }
 
   const inputClass =
-    'w-full border border-gray-300 focus:border-gold-500 focus:ring-1 focus:ring-gold-500/30 px-4 py-3 text-sm outline-none transition-colors bg-white'
+    'w-full border border-gray-300 rounded-md focus:border-gold-500 focus:ring-1 focus:ring-gold-500/30 px-4 py-3 text-sm outline-none transition-colors bg-white'
 
   return (
     <>
@@ -149,7 +149,7 @@ export default function Events() {
                 </div>
               )}
 
-              <button type="submit" disabled={status === 'sending'} className="btn-gold disabled:opacity-60">
+              <button type="submit" disabled={status === 'sending'} className="btn-gold rounded-md disabled:opacity-60">
                 {status === 'sending' ? t('common.sending') : t('common.send')}
               </button>
             </form>

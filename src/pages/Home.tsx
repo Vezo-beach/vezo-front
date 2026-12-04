@@ -88,6 +88,7 @@ export default function Home() {
       </section>
 
       {/* Highlights */}
+      {/*
       <AnimatedSection className="container-luxe py-20 md:py-28">
         <SectionHeading eyebrow={t('home.highlightsEyebrow')} title={t('home.highlightsTitle')} />
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 mt-14">
@@ -102,7 +103,7 @@ export default function Home() {
           ))}
         </div>
       </AnimatedSection>
-
+      */}
 
       {/* Gallery */}
       <AnimatedSection className="container-luxe py-20 md:py-28">
