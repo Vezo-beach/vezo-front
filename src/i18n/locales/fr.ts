@@ -251,6 +251,7 @@ const fr = {
     introText:
       "Séminaires, mariages ou réceptions privées : nos événements se déroulent au restaurant de l'hôtel. Contactez-nous pour une prestation sur mesure, adaptée à votre projet.",
     guestCountPlaceholder: 'Nombre de personnes',
+    eventDateLabel: "Date de l'événement",
     errorName: 'Veuillez saisir votre nom.',
     errorEmail: 'Veuillez saisir une adresse e-mail valide.',
     errorDate: "Veuillez choisir la date de l'événement.",

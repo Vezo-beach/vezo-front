@@ -89,6 +89,7 @@ export default function Events() {
                 <input
                   required
                   placeholder={t('contact.namePlaceholder')}
+                  aria-label={t('contact.namePlaceholder')}
                   value={form.name}
                   onChange={(e) => update('name', e.target.value)}
                   className={inputClass}
@@ -97,6 +98,7 @@ export default function Events() {
                   required
                   type="email"
                   placeholder={t('contact.emailPlaceholder')}
+                  aria-label={t('contact.emailPlaceholder')}
                   value={form.email}
                   onChange={(e) => update('email', e.target.value)}
                   className={inputClass}
@@ -107,6 +109,7 @@ export default function Events() {
                 <input
                   type="tel"
                   placeholder={t('contact.phoneLabel')}
+                  aria-label={t('contact.phoneLabel')}
                   value={form.phone}
                   onChange={(e) => update('phone', e.target.value)}
                   className={inputClass}
@@ -116,24 +119,29 @@ export default function Events() {
                   type="number"
                   min={1}
                   placeholder={t('events.guestCountPlaceholder')}
+                  aria-label={t('events.guestCountPlaceholder')}
                   value={form.guestCount}
                   onChange={(e) => update('guestCount', e.target.value)}
                   className={inputClass}
                 />
               </div>
 
-              <input
-                required
-                type="date"
-                value={form.eventDate}
-                onChange={(e) => update('eventDate', e.target.value)}
-                className={inputClass}
-              />
+              <label className="block">
+                <span className="block mb-1.5 text-sm text-white/70">{t('events.eventDateLabel')}</span>
+                <input
+                  required
+                  type="date"
+                  value={form.eventDate}
+                  onChange={(e) => update('eventDate', e.target.value)}
+                  className={inputClass}
+                />
+              </label>
 
               <textarea
                 required
                 rows={4}
                 placeholder={t('contact.messagePlaceholder')}
+                  aria-label={t('contact.messagePlaceholder')}
                 value={form.message}
                 onChange={(e) => update('message', e.target.value)}
                 className={inputClass}
