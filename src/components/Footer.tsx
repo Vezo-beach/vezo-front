@@ -32,10 +32,10 @@ export default function Footer() {
           <div className="font-serif text-xl text-white tracking-wider mb-4">Le Vezo Beach</div>
           <p className="text-sm leading-relaxed">{t('footer.aboutText')}</p>
           <div className="flex items-center gap-4 mt-5">
-            <a href="https://www.facebook.com/hotelvezobeachmorondava?mibextid=rS40aB7S9Ucbxw6v" target="_blank" rel="noreferrer" aria-label="Facebook" className="text-brand-gold hover:text-white transition-colors">
+            <a href="https://www.facebook.com/hotelvezobeachmorondava/" target="_blank" rel="noreferrer" aria-label="Facebook" className="text-brand-gold hover:text-white transition-colors">
               <Facebook size={20} />
             </a>
-            <a href="https://www.instagram.com/hotelvezobeach_morondava?dlrf=MWQwcHJuM3V1MnhhMQ==" target="_blank" rel="noreferrer" aria-label="Instagram" className="text-brand-gold hover:text-white transition-colors">
+            <a href="https://www.instagram.com/hotelvezobeach_morondava/" target="_blank" rel="noreferrer" aria-label="Instagram" className="text-brand-gold hover:text-white transition-colors">
               <Instagram size={20} />
             </a>
           </div>

@@ -75,7 +75,7 @@ export default function Contact() {
             <h3 className="font-serif text-xl mb-4">{t('contact.socialTitle')}</h3>
             <div className="flex items-center gap-4">
               <a
-                href="https://www.facebook.com/hotelvezobeachmorondava?mibextid=rS40aB7S9Ucbxw6v"
+                href="https://www.facebook.com/hotelvezobeachmorondava/"
                 target="_blank"
                 rel="noreferrer"
                 className="w-10 h-10 rounded-full bg-cream flex items-center justify-center text-brand-gold hover:bg-brand-gold hover:text-white transition-colors"
@@ -84,7 +84,7 @@ export default function Contact() {
                 <Facebook size={18} />
               </a>
               <a
-                href="https://www.instagram.com/hotelvezobeach_morondava?dlrf=MWQwcHJuM3V1MnhhMQ=="
+                href="https://www.instagram.com/hotelvezobeach_morondava/"
                 target="_blank"
                 rel="noreferrer"
                 className="w-10 h-10 rounded-full bg-cream flex items-center justify-center text-brand-gold hover:bg-brand-gold hover:text-white transition-colors"
