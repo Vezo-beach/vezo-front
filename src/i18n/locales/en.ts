@@ -47,7 +47,7 @@ const en = {
     introText:
       'Vezo Beach Morondava is a 3-star hotel ideally located by the sea. Enjoy a relaxing stay in a beautiful setting with breathtaking ocean views. Our hotel offers comfortable accommodation and quality services to make your stay unforgettable.',
     introTextContinued:
-      'Relax on the fine sand beach, dive into the turquoise waters or explore the picturesque surroundings. Whether you are looking for a romantic getaway, outdoor adventures or simply relaxation, Vezo Beach Morondava is the perfect place for you. Book now and discover the beauty of the Malagasy coast at our charming hotel.',
+      'Relax on the fine sand beach, swim in the Mozambique Channel or explore the picturesque surroundings. Whether you are looking for a romantic getaway, outdoor adventures or simply relaxation, Vezo Beach Morondava is the perfect place for you. Book now and discover the beauty of the Malagasy coast at our charming hotel.',
     servicesEyebrow: 'Our Services',
     servicesTitle: 'A charming beachfront hotel',
     service1Title: 'Rooms & Suites',
