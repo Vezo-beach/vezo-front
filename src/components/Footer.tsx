@@ -77,9 +77,8 @@ export default function Footer() {
               <Mail size={18} className="text-brand-gold shrink-0 mt-0.5" aria-hidden="true" />
               <div>
                 <span className="block text-white/50 text-xs uppercase tracking-widest2 mb-1">{t('contact.emailInfoLabel')}</span>
-                <a href="mailto:vezobeach@gmail.com" className="block hover:text-gold-500 transition-colors break-all">vezobeach@gmail.com</a>
+                <a href="mailto:resa.vezobeach@telma.net" className="block font-medium text-white hover:text-gold-500 transition-colors break-all">resa.vezobeach@telma.net</a>
                 <a href="mailto:direction.vezobeach@telma.net" className="block hover:text-gold-500 transition-colors break-all">direction.vezobeach@telma.net</a>
-                <a href="mailto:resa.vezobeach@telma.net" className="block hover:text-gold-500 transition-colors break-all">resa.vezobeach@telma.net</a>
               </div>
             </div>
           </div>

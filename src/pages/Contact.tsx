@@ -61,14 +61,11 @@ export default function Contact() {
               <Mail size={18} className="text-brand-gold mt-0.5 shrink-0" />
               <div>
                 <div className="font-medium text-charcoal">{t('contact.emailInfoLabel')}</div>
-                <a href="mailto:vezobeach@gmail.com" className="text-gray-600 hover:text-gold-600 block">
-                  vezobeach@gmail.com
+                <a href="mailto:resa.vezobeach@telma.net" className="font-medium text-charcoal hover:text-gold-600 block">
+                  resa.vezobeach@telma.net
                 </a>
                 <a href="mailto:direction.vezobeach@telma.net" className="text-gray-600 hover:text-gold-600 block">
                   direction.vezobeach@telma.net
-                </a>
-                <a href="mailto:resa.vezobeach@telma.net" className="text-gray-600 hover:text-gold-600 block">
-                  resa.vezobeach@telma.net
                 </a>
               </div>
             </div>
