@@ -20,12 +20,12 @@ export default function Rooms() {
       {/* Intro */}
       <AnimatedSection className="container-luxe py-20 md:py-24">
         <SectionHeading
-          eyebrow={t('common.ourStory')}
+          eyebrow={t('rooms.introEyebrow')}
           title={t('rooms.introTitle')}
           text={
             <>
               {introTextBeforeStars}
-              <span className="inline-flex align-middle gap-0.5 text-gold-500" aria-hidden="true">
+              <span className="inline-block whitespace-nowrap align-middle text-gold-500 [&>svg]:inline-block [&>svg]:mx-px" aria-hidden="true">
                 {[0, 1, 2].map((star) => (
                   <Star key={star} size={16} fill="currentColor" strokeWidth={1.5} />
                 ))}

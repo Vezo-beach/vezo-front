@@ -85,6 +85,7 @@ const fr = {
     ctaText: "Réservez dès maintenant votre séjour au Vezo Beach.",
   },
   rooms: {
+    introEyebrow: 'Nos chambres',
     heroTitle: 'Chambres & Suites',
     heroSubtitle: 'Offrez-vous une expérience unique, où chaque détail est pensé pour votre bien-être',
     introTitle: 'Un cocon de confort et de raffinement',

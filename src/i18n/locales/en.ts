@@ -85,6 +85,7 @@ const en = {
     ctaText: 'Book your stay at Le Vezo Beach Morondava now.',
   },
   rooms: {
+    introEyebrow: 'Our Rooms',
     heroTitle: 'Rooms & Suites',
     heroSubtitle: 'Enjoy a unique experience where every detail is designed for your wellbeing',
     introTitle: 'A cocoon of comfort and refinement',
