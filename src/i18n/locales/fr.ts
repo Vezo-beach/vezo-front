@@ -45,9 +45,9 @@ const fr = {
     introEyebrow: 'HÔTEL ⭐ ⭐ ⭐ À MORONDAVA',
     introTitle: 'Hôtel Le Vezo Beach Morondava',
     introText:
-      'Vezo Beach Morondava est un hôtel 3 étoiles idéalement situé au bord de la mer. Profitez de vacances relaxantes dans un cadre magnifique avec des vues imprenables sur l’océan. Notre hôtel offre un hébergement confortable et des services de qualité pour rendre votre séjour inoubliable. Détendez-vous sur la plage de sable fin,',
+      'Vezo Beach Morondava est un hôtel 3 étoiles idéalement situé au bord de la mer. Profitez de vacances relaxantes dans un cadre magnifique avec des vues imprenables sur l’océan. Notre hôtel offre un hébergement confortable et des services de qualité pour rendre votre séjour inoubliable.',
     introTextContinued:
-      'plongez dans les eaux turquoise ou explorez les environs pittoresques. Que vous soyez à la recherche d’une escapade romantique, d’aventures en plein air ou simplement de détente, Vezo Beach Morondava est l’endroit parfait pour vous. Réservez dès maintenant et découvrez la beauté de la côte malgache dans notre hôtel de charme.',
+      'Détendez-vous sur la plage de sable fin, plongez dans les eaux turquoise ou explorez les environs pittoresques. Que vous soyez à la recherche d’une escapade romantique, d’aventures en plein air ou simplement de détente, Vezo Beach Morondava est l’endroit parfait pour vous. Réservez dès maintenant et découvrez la beauté de la côte malgache dans notre hôtel de charme.',
     servicesEyebrow: 'Nos services',
     servicesTitle: 'Un hôtel de charme au bord de l’océan',
     service1Title: 'Chambres & Suites',
