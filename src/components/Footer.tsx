@@ -5,7 +5,8 @@ import { useState } from 'react'
 import { api } from '@/utils/api'
 
 export default function Footer() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  const isEnglish = i18n.resolvedLanguage?.startsWith('en') ?? false
   const [email, setEmail] = useState('')
   const [subscribed, setSubscribed] = useState(false)
   const [subscribing, setSubscribing] = useState(false)
@@ -111,7 +112,9 @@ export default function Footer() {
       <div className="border-t border-white/10 py-6">
         <div className="container-luxe flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-white/50">
           <span>© {new Date().getFullYear()} Le Vezo Beach Morondava. {t('footer.rights')}</span>
-          <span>Madagascar</span>
+          <Link to="/politique-confidentialite" className="hover:text-white transition-colors">
+            {isEnglish ? 'Privacy policy' : 'Confidentialité & données personnelles'}
+          </Link>
         </div>
       </div>
     </footer>

@@ -68,4 +68,12 @@ export const seoByPath: Record<string, PageSeo> = {
     descriptionEn:
       'Contact Le Vezo Beach in Morondava to plan your stay and send your booking request.',
   },
+  '/politique-confidentialite': {
+    title: 'Confidentialité & données personnelles | Le Vezo Beach',
+    description:
+      'Découvrez comment Le Vezo Beach traite les données personnelles et comment exercer vos droits.',
+    titleEn: 'Privacy & Personal Data | Le Vezo Beach',
+    descriptionEn:
+      'Learn how Le Vezo Beach handles personal data and how to exercise your privacy rights.',
+  },
 }
