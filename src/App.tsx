@@ -13,6 +13,7 @@ import Spa from '@/pages/Spa'
 import Events from '@/pages/Events'
 import Discover from '@/pages/Discover'
 import Contact from '@/pages/Contact'
+import Privacy from '@/pages/Privacy'
 
 
 function ScrollToTop() {
@@ -75,6 +76,7 @@ export default function App() {
           <Route path="/decouvrir-morondava" element={<Discover />} />
           <Route path="/decouvrir-antsirabe" element={<Discover />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/politique-confidentialite" element={<Privacy />} />
         </Routes>
       </main>
       <Footer />
